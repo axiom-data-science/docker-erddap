@@ -18,6 +18,7 @@ See https://hub.docker.com/r/erddap/erddap for more details.
 Most recent versions:
 
 * `axiom/docker-erddap:latest`
+* `axiom/docker-erddap:v2.31.5`
 * `axiom/docker-erddap:v2.31.1`
 * `axiom/docker-erddap:v2.31.0`
 * `axiom/docker-erddap:v2.30.0`
